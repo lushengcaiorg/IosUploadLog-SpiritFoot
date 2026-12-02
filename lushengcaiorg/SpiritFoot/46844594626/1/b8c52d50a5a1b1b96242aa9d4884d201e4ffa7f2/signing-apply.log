@@ -1,0 +1,5 @@
+已更新 TargetAttributes 手动签名 target=1
+已更新签名配置：com.spirit.foot.app(2)；手动签名 target=1；项目级清理=0；xcconfig=0
+手动签名校验通过：
+target=SpiritFoot config=Debug bundleId=com.spirit.foot.app profileUuid=22cd5bff-1160-4996-b1b9-ca7e0e14849c profileName=appstore-com.spirit.foot.app-20261202084755391 team=C6FCVAR45U identity=Apple Distribution: shengcai lu (C6FCVAR45U)
+target=SpiritFoot config=Release bundleId=com.spirit.foot.app profileUuid=22cd5bff-1160-4996-b1b9-ca7e0e14849c profileName=appstore-com.spirit.foot.app-20261202084755391 team=C6FCVAR45U identity=Apple Distribution: shengcai lu (C6FCVAR45U)

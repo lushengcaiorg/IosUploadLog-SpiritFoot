@@ -1,0 +1,1 @@
+/Users/runner/work/SpiritFoot/SpiritFoot/SpiritFoot.xcodeproj: error: Provisioning profile "appstore-com.spirit.foot.app-20261202084755391" doesn't include the com.apple.developer.healthkit and com.apple.developer.healthkit.access entitlements. (in target 'SpiritFoot' from project 'SpiritFoot')
