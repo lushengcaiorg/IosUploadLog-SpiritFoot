@@ -1,0 +1,18 @@
+Running altool at path '/Applications/Xcode_27.1.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources/altool'...
+
+2026-12-02 09:01:45.831 ERROR: [ContentDelivery.Uploader.789D095380] 
+=======================================
+UPLOAD FAILED with 2 errors
+=======================================
+2026-12-02 09:01:45.835 ERROR: [altool.789D095380] This bundle does not support one or more of the devices supported by the previous app version. Your app update must continue to support all devices previously supported. You declare supported devices in Xcode with the Targeted Device Family build setting. Refer to QA1623 for additional information: https://developer.apple.com/library/ios/#qa/qa1623/_index.html (90101) n/a (ID: FKLPO4LDEN7SFPSAAFJ2WTA34M)
+   NSUnderlyingError : A server error occurred. (-19241)
+      code : 90101
+      description : This bundle does not support one or more of the devices supported by the previous app version. Your app update must continue to support all devices previously supported. You declare supported devices in Xcode with the Targeted Device Family build setting. Refer to QA1623 for additional information: https://developer.apple.com/library/ios/#qa/qa1623/_index.html
+   iris-code : 90101
+Invalid large app icon. The large app icon in the asset catalog in “SpiritFoot.app” can’t be transparent or contain an alpha channel. For details, visit: https://developer.apple.com/design/human-interface-guidelines/app-icons. (90717) n/a (ID: FKLPO4LDEN7SFPSAAFJ2WTA34M)
+   NSUnderlyingError : A server error occurred. (-19241)
+      code : 90717
+      description : Invalid large app icon. The large app icon in the asset catalog in “SpiritFoot.app” can’t be transparent or contain an alpha channel. For details, visit: https://developer.apple.com/design/human-interface-guidelines/app-icons.
+   iris-code : 90717
+2026-12-02 09:01:45.836 ERROR: [altool.main] ExitFailure (31)
+Failed to upload package.
