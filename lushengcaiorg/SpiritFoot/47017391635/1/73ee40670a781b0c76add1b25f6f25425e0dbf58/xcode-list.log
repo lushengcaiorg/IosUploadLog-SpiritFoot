@@ -1,0 +1,17 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/SpiritFoot/SpiritFoot/SpiritFoot.xcworkspace
+
+Information about workspace "SpiritFoot":
+    Schemes:
+        Pods-SpiritFoot
+        Pods-SpiritFoot_Test
+        Pods-SpiritFootTests
+        SpiritFoot
+        SpiritFoot_Test
+        SubscriptionKit
+        SubscriptionKit-SubscriptionKit
+        SVProgressHUD
+        UMAPM
+        UMCommon
+        UMDevice
+

@@ -1,0 +1,13 @@
+Running altool at path '/Applications/Xcode_27.1.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources/altool'...
+
+2026-12-03 02:12:28.534 ERROR: [ContentDelivery.Uploader.79D0C95380] 
+=======================================
+UPLOAD FAILED with 1 error
+=======================================
+2026-12-03 02:12:28.538 ERROR: [altool.79D0C95380] Invalid large app icon. The large app icon in the asset catalog in “SpiritFoot.app” can’t be transparent or contain an alpha channel. For details, visit: https://developer.apple.com/design/human-interface-guidelines/app-icons. (90717) n/a (ID: 6JWO4KXYTICZ5CFH2ZOJXVJTAQ)
+   NSUnderlyingError : A server error occurred. (-19241)
+      code : 90717
+      description : Invalid large app icon. The large app icon in the asset catalog in “SpiritFoot.app” can’t be transparent or contain an alpha channel. For details, visit: https://developer.apple.com/design/human-interface-guidelines/app-icons.
+   iris-code : 90717
+2026-12-03 02:12:28.539 ERROR: [altool.main] ExitFailure (31)
+Failed to upload package.
